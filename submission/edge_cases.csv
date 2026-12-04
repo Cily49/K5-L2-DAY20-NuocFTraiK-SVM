@@ -1,7 +1,7 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
-EC-01,clip_086,24,"Đêm: vạch làn ở xa bị chói đèn đường, khó thấy điểm cuối","(a) vẽ tới điểm còn thấy rõ; (b) ngoại suy tới điểm tụ",,R-LANE-01,,mở
-EC-02,clip_052,24,"Đèn giao thông ở xa sát ngưỡng 8 px, khó đọc màu","(a) không gán nếu < 8 px; (b) gán color=unknown",,R-TRK-04,,mở
+EC-01,clip_086,24,"Đêm: vạch làn ở xa bị chói đèn đường, khó thấy điểm cuối","(a) vẽ tới điểm còn thấy rõ; (b) ngoại suy tới điểm tụ",B,R-LANE-01,CR-043-01,chờ duyệt
+EC-02,clip_052,24,"Đèn giao thông ở xa sát ngưỡng 8 px, khó đọc màu","(a) không gán nếu < 8 px; (b) gán color=unknown",B,R-TRK-04,CR-043-02,chờ duyệt
 EC-03,clip_243,0,"Biển tên đường màu xanh gắn trên cột bên phải","(a) traffic_sign group=information; (b) không gán",,R-SIGN-01,,mở
 EC-04,clip_198,0,"Vạch qua đường sát đáy khung, bị nắp capo che một phần","(a) một polygon dừng tại mép capo; (b) ước lượng cả phần bị che",,R-AREA-01,,mở
-EC-05,clip_086,0,"Vạch trắng đứt bên phải ego ở f0 mờ dần, không còn thấy ở f24","(a) outside khi dưới ngưỡng 30 px; (b) giữ track ước lượng vì bị xe che",,R-TRK-02,,mở
+EC-05,clip_086,0,"Vạch trắng đứt bên phải ego ở f0 mờ dần, không còn thấy ở f24","(a) outside khi dưới ngưỡng 30 px; (b) giữ track ước lượng vì bị xe che",B,R-TRK-02,CR-043-03,chờ duyệt
 EC-06,clip_157,25,"Biển giới hạn tốc độ 40 gắn trên cầu vượt bộ hành, cạnh bảng quảng cáo","(a) gán prohibitory, bỏ bảng quảng cáo; (b) không gán vì không gắn trên cột",,R-SIGN-01,,mở
