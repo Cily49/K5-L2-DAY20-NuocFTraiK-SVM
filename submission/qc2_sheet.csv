@@ -1,1 +1,61 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+086-00-0,clip_086,0,0,lane,,,,,"R1 dashed/white; 7 points, reviewed against video in CVAT"
+086-30-1,clip_086,30,1,lane,,,,,L1 solid/yellow; reviewed in CVAT and confirmed in team-gold XML
+086-35-1,clip_086,35,1,lane,,,,,L1 solid/yellow; reviewed in CVAT and confirmed in team-gold XML
+052-02-0,clip_052,2,0,traffic_light,,,,,Green signal visible inside the box.
+083-47-6,clip_083,47,6,traffic_sign,,,,,Box encloses the red-rimmed prohibitory sign.
+086-09-1,clip_086,9,1,lane,,,,,L1 polyline follows the visible continuous yellow marking.
+086-15-1,clip_086,15,1,lane,,,,,L1 polyline follows the visible continuous yellow marking.
+086-22-1,clip_086,22,1,lane,,,,,L1 polyline follows the visible continuous yellow marking.
+086-28-1,clip_086,28,1,lane,,,,,L1 polyline follows the visible continuous yellow marking.
+086-38-1,clip_086,38,1,lane,,,,,L1 polyline follows the visible continuous yellow marking.
+083-34-12,clip_083,34,12,lane,QCV-23,nhẹ,R-LANE-01,no,Polyline deviates 16.1 px from f33; the plotted bend follows the curb area rather than a visible painted lane line.
+198-08-9,clip_198,8,9,road_curb,QCV-23,nhẹ,R-CURB-01,no,Polyline deviates 10.7 px from f7; across the visible corner the overlay runs into the roadway away from the curb edge.
+243-06-0,clip_243,6,0,road_curb,,,,,Polyline follows the visible left curb at the road surface.
+243-11-0,clip_243,11,0,road_curb,,,,,Polyline follows the visible left curb at the road surface.
+243-16-0,clip_243,16,0,road_curb,,,,,Polyline follows the visible left curb at the road surface.
+157-10-6,clip_157,10,6,road_curb,,,,,Polyline follows the visible right curb; part is occluded by the parked car.
+174-08-2,clip_174,8,2,road_curb,,,,,Polyline follows the right curb along the visible roadside ramp.
+174-42-3,clip_174,42,3,road_curb,,,,,Polyline follows the visible left curb at the road surface.
+086-05-1,clip_086,5,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-06-1,clip_086,6,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-07-1,clip_086,7,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-08-1,clip_086,8,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-10-1,clip_086,10,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-11-1,clip_086,11,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-12-1,clip_086,12,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-13-1,clip_086,13,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-14-1,clip_086,14,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-16-1,clip_086,16,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-17-1,clip_086,17,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-18-1,clip_086,18,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-19-1,clip_086,19,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-20-1,clip_086,20,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-21-1,clip_086,21,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-23-1,clip_086,23,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-24-1,clip_086,24,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-25-1,clip_086,25,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-26-1,clip_086,26,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-27-1,clip_086,27,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-29-1,clip_086,29,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-31-1,clip_086,31,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-32-1,clip_086,32,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-33-1,clip_086,33,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-34-1,clip_086,34,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+086-36-1,clip_086,36,1,lane,,,,,Overlay follows the visible continuous yellow L1 line.
+243-04-0,clip_243,4,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-05-0,clip_243,5,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-07-0,clip_243,7,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-08-0,clip_243,8,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-09-0,clip_243,9,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-10-0,clip_243,10,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-12-0,clip_243,12,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-13-0,clip_243,13,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+243-14-0,clip_243,14,0,road_curb,,,,,Overlay follows the visible left curb by the gate.
+083-42-6,clip_083,42,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-43-6,clip_083,43,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-44-6,clip_083,44,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-45-6,clip_083,45,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-46-6,clip_083,46,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-48-6,clip_083,48,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.
+083-49-6,clip_083,49,6,traffic_sign,,,,,Box follows the visible red-rimmed prohibitory sign.

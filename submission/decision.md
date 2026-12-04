@@ -1,10 +1,7 @@
-# Memo quyết định (5 dòng)
+# Memo quyết định
 
-<!-- Điền số liệu thật. Mỗi kết luận phải có số đi kèm (−5 điểm cho mỗi kết luận không số liệu). -->
-<!-- Chọn đúng một kết luận từ gold_report.md: ✓ Release, ⏸ Hold hoặc ↻ Rework. -->
-
-Nhóm: … Guideline: v1 Ngày: …
-Mẫu kiểm: … nhãn (≥ 60) · lỗi nặng: … · lỗi chính: …% · lỗi nhẹ: …
-Đồng thuận (overlap clip): F1 … → …, kappa … → …, α … (CI …), ID switch/100 track-frame … → …
-Quyết định: … — lý do: …
-Rủi ro còn lại: … (dựa trên thẻ metadata clip, vd. "chỉ 1/7 clip ban đêm")
+Nhóm 043 · Guideline v1 · 04/12/2026
+Mẫu kiểm: 60 nhãn trên 7 clip · lỗi nặng: 0 · lỗi chính: 0 (0,0%) · lỗi nhẹ: 2 · ca mơ hồ chờ duyệt: 0.
+Đồng thuận overlap: F1 0,66 → 0,67 · kappa nhóm biển 0,51 → 0,47 · α nhóm biển v1 0,421 (CI 95% [0,212; 0,611]) · ID switch/100 track-frame 3,95 → 1,27.
+Quyết định: ✓ Release — 60 nhãn đã kiểm, 0 lỗi nặng, 0,0% lỗi chính (ngưỡng 5%) và 0 ca mơ hồ chờ duyệt.
+Rủi ro còn lại: 34/60 mẫu đến từ clip overlap; metadata ghi 1/7 clip bắt buộc là cảnh ban đêm.
