@@ -1,0 +1,4 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_086,24,"Đêm: vạch làn đứt ở xa bị chói đèn đường, khó thấy điểm cuối","(a) vẽ tới điểm còn thấy rõ; (b) ngoại suy tới điểm tụ",,R-LANE-01,,mở
+EC-02,clip_052,24,"Đèn giao thông ở xa chỉ vài pixel, khó đọc màu","(a) không gán nếu < 8 px; (b) gán color=unknown",,R-TRK-04,,mở
+EC-03,clip_243,0,"Biển tên phố màu xanh gắn tường nhà","(a) traffic_sign group=information; (b) không gán",,R-SIGN-01,,mở
