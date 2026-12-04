@@ -103,6 +103,7 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 - `043_clip_086_binh.xml` · `4c9471ed17b2a534cf1d9a5a52c5935f0b9d4572f62b36a6f32ea0c04cee97b8`
 - `043_clip_086_ngoc.xml` · `cbe05cb3abdde7a662a9a13fc1fca6f11fdc64f010da48539b11a3dba45492fc`
+
 ## Phân tích bất đồng
 
 Ba ca dưới đây được tìm bằng cách ghép cặp hai export v0, sau đó đối chiếu trong CVAT.
